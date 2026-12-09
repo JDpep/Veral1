@@ -1,0 +1,9 @@
+# Solo la landing va al repositorio; entregables y fuentes de trabajo se quedan en local
+Entregables/
+_editables/
+
+# Sistema y herramientas
+.DS_Store
+*.db
+*.rvf
+.vercel/

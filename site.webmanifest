@@ -1,0 +1,11 @@
+{
+  "name": "VERAL · Modelo de Flexibilidad Laboral BCSTC",
+  "short_name": "VERAL",
+  "icons": [
+    { "src": "assets/img/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#223947",
+  "background_color": "#15252F",
+  "display": "browser"
+}

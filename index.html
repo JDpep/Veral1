@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VERAL · Modelo de Flexibilidad Laboral BCSTC: capacite primero, contrate con evidencia</title>
+  <meta name="description" content="VERAL selecciona, contrata, capacita y evalúa a las personas que su empresa va a incorporar, durante la capacitación inicial que prevé la Ley Federal del Trabajo. Usted decide con un expediente completo.">
+  <meta name="theme-color" content="#223947">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="VERAL">
+  <meta property="og:title" content="Contrate en definitiva a quien ya demostró que puede · VERAL">
+  <meta property="og:description" content="Onboarding con capacitación teórica, entrenamiento en sitio y pruebas periódicas, durante la capacitación inicial de la LFT. Hasta 3 meses, o 6 en dirección.">
+  <meta property="og:image" content="assets/img/og-veral.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fuentes/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/estilos.css">
+  <script src="assets/js/datos.js"></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<!-- ===================================================================== NAV -->
+<header class="nav" data-nav>
+  <div class="nav__barra contenedor">
+    <a class="nav__logo" href="#inicio" aria-label="VERAL, inicio">
+      <img class="nav__logo-blanco" src="assets/img/veral-lineal-blanco.svg" alt="VERAL" width="160" height="40">
+      <img class="nav__logo-marino" src="assets/img/veral-lineal-marino.svg" alt="" width="160" height="40" aria-hidden="true">
+    </a>
+    <nav class="nav__enlaces" aria-label="Secciones">
+      <a href="#modelo">El modelo</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#para-quien">Para quién</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="nav__acciones">
+      <a class="boton boton--cian boton--chico" href="#contacto">Agendar diagnóstico</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu>
+        <span class="visualmente-oculto">Abrir menú</span><i></i><i></i>
+      </button>
+    </div>
+  </div>
+  <div class="nav__progreso" aria-hidden="true"><span data-progreso></span></div>
+  <div class="menu-movil" id="menu-movil" hidden data-menu-panel>
+    <a href="#modelo">El modelo</a>
+    <a href="#calculadora">Calculadora</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#para-quien">Para quién</a>
+    <a href="#preguntas">Preguntas</a>
+    <a class="boton boton--cian" href="#contacto">Agendar diagnóstico</a>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ===================================================================== HERO -->
+<section class="hero oscuro" id="inicio">
+  <div class="hero__fondo" aria-hidden="true">
+    <div class="hero__rejilla"></div>
+    <span class="grano"></span>
+  </div>
+
+  <div class="contenedor hero__grid">
+    <div class="hero__texto">
+      <p class="eyebrow eyebrow--claro entra" style="--i:0">Modelo de Flexibilidad Laboral BCSTC</p>
+      <h1 class="hero__titulo entra" style="--i:1">Contrate en definitiva a quien ya <em>demostró</em> que puede.</h1>
+      <p class="hero__lead entra" style="--i:2">VERAL selecciona, contrata, capacita y evalúa a las personas que usted va a incorporar, durante la capacitación inicial que prevé la Ley Federal del Trabajo. Al final, usted decide con un expediente completo en la mano.</p>
+      <div class="hero__ctas entra" style="--i:3">
+        <a class="boton boton--cian" href="#" data-wa="hero">
+          <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          Hablar por WhatsApp
+        </a>
+        <a class="boton boton--fantasma" href="#como-funciona">
+          Ver cómo funciona
+          <svg class="ico ico--flecha" aria-hidden="true"><use href="#i-abajo"/></svg>
+        </a>
+      </div>
+      <dl class="hero__datos entra" style="--i:4">
+        <div><dt>Onboarding 90</dt><dd>Hasta 3 meses</dd></div>
+        <div><dt>Onboarding 180</dt><dd>Hasta 6 meses en dirección</dd></div>
+        <div><dt>IMSS</dt><dd>Salario real desde el día uno</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero-panel" data-hero-panel>
+        <div class="hero-panel__cab">
+          <div class="hero-panel__dia">
+            <span class="mono">Día</span>
+            <b data-contador-hero>63</b>
+            <span class="mono" data-hero-total>de 90</span>
+          </div>
+          <div class="hero-panel__modos" role="group" aria-label="Vista previa de modalidad">
+            <button type="button" class="activo" data-hero-mod="90" aria-pressed="true">90 días</button>
+            <button type="button" data-hero-mod="180" aria-pressed="false">180 días</button>
+          </div>
+        </div>
+
+        <figure class="trazos">
+          <svg class="trazos__v" viewBox="0 0 640 460" focusable="false" aria-hidden="true">
+            <defs>
+              <linearGradient id="g-corto" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3DB4D9"/><stop offset="1" stop-color="#0093BD"/>
+              </linearGradient>
+              <linearGradient id="g-largo" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C7D3DA"/>
+              </linearGradient>
+              <clipPath id="c-largo"><rect class="trazos__clip trazos__clip--largo" x="0" y="34" width="640" height="410"/></clipPath>
+              <clipPath id="c-corto"><rect class="trazos__clip trazos__clip--corto" x="0" y="34" width="640" height="175"/></clipPath>
+            </defs>
+            <g transform="translate(14 0)">
+              <path class="trazos__sombra" d="M72 34 L214 34 L375 314 L304 438 Z M388 34 L530 34 L445 182 L304 182 Z"/>
+              <path clip-path="url(#c-largo)" fill="url(#g-largo)" d="M72 34 L214 34 L375 314 L304 438 Z"/>
+              <path clip-path="url(#c-corto)" fill="url(#g-corto)" d="M388 34 L530 34 L445 182 L304 182 Z"/>
+              <circle class="trazos__punto" cx="304" cy="182" r="7"/>
+              <circle class="trazos__pulso" cx="304" cy="182" r="7"/>
+            </g>
+          </svg>
+          <figcaption class="trazos__etq trazos__etq--corto"><b>01 · Capacitación inicial</b><span data-hero-subcorto>Hasta 3 meses, con cierre</span></figcaption>
+          <figcaption class="trazos__etq trazos__etq--punto"><b>02 · La decisión</b><span>Con evidencia, siempre suya</span></figcaption>
+          <figcaption class="trazos__etq trazos__etq--largo"><b>03 · Contratación definitiva</b><span>Lo que se construye después</span></figcaption>
+        </figure>
+
+        <div class="hero-panel__pie">
+          <div class="hero-telemetria">
+            <div class="hero-telemetria__cab"><span class="ui-punto"></span>Easy Learning · Nodos</div>
+            <div class="ui-nodos"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="act"></i><i></i><i></i></div>
+            <div class="hero-telemetria__sub"><span>7 de 10 dominados</span><span class="mono">70 %</span></div>
+          </div>
+          <div class="hero-telemetria">
+            <div class="hero-telemetria__cab">Opinión final · Exp. 0142</div>
+            <div class="ui-opinion"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Favorable</div>
+            <div class="hero-telemetria__sub"><span>Promotor de ruta · Unidad Norte</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__ley">
+    <div class="contenedor">
+      <span class="mono">Figura prevista en la Ley Federal del Trabajo</span>
+      <span class="hero__ley-sep" aria-hidden="true"></span>
+      <span class="mono">Arts. 35 · 39-B · 39-D · 39-E · 153-A</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== PROBLEMA -->
+<section class="seccion problema" id="rotacion" aria-labelledby="t-problema">
+  <div class="contenedor">
+    <div class="encabezado revela">
+      <p class="eyebrow">La rotación temprana</p>
+      <h2 id="t-problema">Una contratación que no funciona se paga dos veces: <em>al hacerla y al deshacerla.</em></h2>
+    </div>
+    <ol class="problema__lista">
+      <li class="revela" style="--i:0">
+        <span class="problema__n mono">01</span>
+        <h3>Se contrata por entrevista.</h3>
+        <p>En 45 minutos no se ve cómo trabaja alguien durante una jornada real, con clientes reales y presión real.</p>
+      </li>
+      <li class="revela" style="--i:1">
+        <span class="problema__n mono">02</span>
+        <h3>Se capacita sobre la marcha.</h3>
+        <p>La inducción depende de quién tenga tiempo ese día. Cada plaza y cada centro de costos lo hace distinto.</p>
+      </li>
+      <li class="revela" style="--i:2">
+        <span class="problema__n mono">03</span>
+        <h3>Se decide sin evidencia.</h3>
+        <p>Cuando llega la hora de confirmar a alguien, no hay bitácora, ni pruebas, ni expediente. Solo impresiones.</p>
+      </li>
+    </ol>
+    <p class="problema__remate revela">El modelo BCSTC convierte esos primeros meses en un periodo con <strong>método</strong>, <strong>fecha de cierre</strong> y una <strong>decisión documentada</strong>.</p>
+  </div>
+</section>
+
+<!-- ===================================================================== CALCULADORA -->
+<section class="seccion calculadora-sec" id="calculadora" aria-labelledby="t-calc">
+  <div class="contenedor">
+    <div class="encabezado encabezado--doble revela">
+      <div>
+        <p class="eyebrow">Calculadora de rotación temprana</p>
+        <h2 id="t-calc">Lo que hoy le cuesta <em>decidir tarde.</em></h2>
+      </div>
+      <p class="encabezado__lead">Calcule el impacto actual de sus bajas antes de los primeros 3 meses con sus propias cifras y supuestos abiertos. Sin promesas de ahorros en seguridad social: solo el costo operativo real de volver a empezar.</p>
+    </div>
+
+    <div class="calc revela" data-calc>
+      <div class="calc__controles">
+        <div class="calc__campo">
+          <div class="calc__cab">
+            <label for="c-contrataciones">Contrataciones al año</label>
+            <output class="calc__val mono" id="o-contrataciones" for="c-contrataciones">120 personas</output>
+          </div>
+          <input id="c-contrataciones" type="range" min="10" max="600" step="5" value="120" data-c="contrataciones">
+          <div class="calc__atajos" role="group" aria-label="Volumen sugerido">
+            <button type="button" data-c-preset="contrataciones:30">30</button>
+            <button type="button" data-c-preset="contrataciones:120" class="activo">120</button>
+            <button type="button" data-c-preset="contrataciones:250">250</button>
+            <button type="button" data-c-preset="contrataciones:450">450</button>
+          </div>
+        </div>
+
+        <div class="calc__campo">
+          <div class="calc__cab">
+            <label for="c-rotacion">Salidas antes de cumplir 3 meses</label>
+            <output class="calc__val mono" id="o-rotacion" for="c-rotacion">25 %</output>
+          </div>
+          <input id="c-rotacion" type="range" min="5" max="60" step="1" value="25" data-c="rotacion">
+          <div class="calc__escala mono"><span>5 %</span><span>30 %</span><span>60 %</span></div>
+        </div>
+
+        <div class="calc__campo">
+          <div class="calc__cab">
+            <label for="c-salario">Salario mensual bruto promedio</label>
+            <output class="calc__val mono" id="o-salario" for="c-salario">$12,000</output>
+          </div>
+          <input id="c-salario" type="range" min="8000" max="45000" step="500" value="12000" data-c="salario">
+          <div class="calc__escala mono"><span>$8,000</span><span>$25,000</span><span>$45,000</span></div>
+        </div>
+
+        <details class="calc__supuestos">
+          <summary>Supuestos del cálculo <span class="mono">Editables</span></summary>
+          <div class="calc__sup-grid">
+            <label><span>Reclutamiento por vacante ($)</span><input type="number" min="0" step="250" value="4500" data-c="reclutamiento"></label>
+            <label><span>Duración promedio (meses)</span><input type="number" min="0.5" max="3" step="0.25" value="1.5" data-c="meses"></label>
+            <label><span>Factor costo laboral (× salario)</span><input type="number" min="1" max="2" step="0.05" value="1.35" data-c="factor"></label>
+            <label><span>Productividad en el periodo (%)</span><input type="number" min="0" max="90" step="5" value="40" data-c="productividad"></label>
+            <label><span>Horas de supervisión dedicadas</span><input type="number" min="0" step="2" value="20" data-c="horas"></label>
+            <label><span>Costo por hora de supervisión ($)</span><input type="number" min="0" step="25" value="250" data-c="costoHora"></label>
+          </div>
+          <button type="button" class="calc__reset" data-c-reset>Restablecer supuestos iniciales</button>
+        </details>
+      </div>
+
+      <div class="calc__resultado" aria-live="polite">
+        <p class="eyebrow eyebrow--claro">Lo que hoy le cuesta la rotación temprana</p>
+        <p class="calc__total" data-c-total>$729,000</p>
+        <p class="calc__sub" data-c-sub><strong>30 bajas tempranas al año</strong> · $24,300 por cada baja</p>
+
+        <div class="calc__barra" aria-hidden="true">
+          <span class="cb-recl" data-cb-recl style="width:19%"></span>
+          <span class="cb-impr" data-cb-impr style="width:60%"></span>
+          <span class="cb-sup" data-cb-sup style="width:21%"></span>
+        </div>
+        <dl class="calc__desglose">
+          <div><dt><i class="cb-dot cb-dot--recl"></i>Reclutamiento</dt><dd data-c-recl>$135,000</dd></div>
+          <div><dt><i class="cb-dot cb-dot--impr"></i>Tiempo no productivo</dt><dd data-c-impr>$437,400</dd></div>
+          <div><dt><i class="cb-dot cb-dot--sup"></i>Supervisión perdida</dt><dd data-c-sup>$150,000</dd></div>
+        </dl>
+
+        <div class="calc__escenario">
+          <div class="calc__esc-cab">
+            <label for="c-mejora">Si ordena su onboarding y reduce estas salidas en</label>
+            <output class="mono" id="o-mejora" data-c-mejora-lbl>35 %</output>
+          </div>
+          <input id="c-mejora" type="range" min="10" max="70" step="5" value="35" data-c="mejora">
+          <p class="calc__esc-val">Desgaste anual evitado estimado: <strong data-c-ahorro>$255,150</strong></p>
+          <p class="calc__leyenda">Escenario hipotético con sus supuestos. No es una promesa de resultado.</p>
+        </div>
+
+        <a class="boton boton--cian boton--ancho" href="#contacto" data-c-enviar>
+          Llevar este cálculo al diagnóstico
+          <svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== MODELO -->
+<section class="seccion modelo" id="modelo" aria-labelledby="t-modelo">
+  <div class="contenedor">
+    <div class="encabezado encabezado--doble revela">
+      <div>
+        <p class="eyebrow">El modelo</p>
+        <h2 id="t-modelo">Tres soportes, <em>un expediente.</em></h2>
+      </div>
+      <p class="encabezado__lead">Según la actividad económica y el ramo de su empresa, diseñamos la metodología de todo el onboarding: qué actividades se aprenden, qué cobertura tiene y cómo se documenta. La implementamos junto con su área de Recursos Humanos, desde el reclutamiento.</p>
+    </div>
+
+    <div class="soportes">
+      <article class="soporte revela" style="--i:0">
+        <header>
+          <span class="soporte__n mono">01</span>
+          <h3>Capacitación teórica</h3>
+          <p>La teoría se libera por <strong>nodos</strong> en Easy Learning, nuestra capacitadora. Cada nodo se abre cuando la persona domina el anterior.</p>
+        </header>
+        <div class="maqueta" aria-hidden="true">
+          <div class="maqueta__cab"><span>Ruta de aprendizaje</span><span class="mono">7/10</span></div>
+          <ul class="m-nodos">
+            <li class="ok"><i></i>Inducción a la empresa<span class="mono">100 %</span></li>
+            <li class="ok"><i></i>Producto y servicio<span class="mono">100 %</span></li>
+            <li class="ok"><i></i>Seguridad y protocolos<span class="mono">100 %</span></li>
+            <li class="act"><i></i>Atención en ruta<span class="mono">62 %</span></li>
+            <li class="bloq"><i></i>Cierre y cobranza<span class="mono">—</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="soporte revela" style="--i:1">
+        <header>
+          <span class="soporte__n mono">02</span>
+          <h3>Entrenamiento en sitio</h3>
+          <p>Práctica en cada centro de trabajo, <strong>dentro de la jornada laboral</strong>, con programa, acompañamiento y bitácora diaria.</p>
+        </header>
+        <div class="maqueta" aria-hidden="true">
+          <div class="maqueta__cab"><span>Bitácora · Semana 6</span><span class="mono">Unidad Norte</span></div>
+          <ul class="m-bitacora">
+            <li><span class="mono">LUN</span><b>Ruta acompañada</b><span class="m-chip">6 h</span></li>
+            <li><span class="mono">MAR</span><b>Visita a 14 clientes</b><span class="m-chip">7 h</span></li>
+            <li><span class="mono">MIÉ</span><b>Reporte de cobranza</b><span class="m-chip">2 h</span></li>
+            <li class="hoy"><span class="mono">JUE</span><b>Ruta sin acompañante</b><span class="m-chip m-chip--cian">En curso</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="soporte revela" style="--i:2">
+        <header>
+          <span class="soporte__n mono">03</span>
+          <h3>Pruebas periódicas</h3>
+          <p>Evaluaciones de desempeño al cierre de cada mes. Terminan en una <strong>opinión para la contratación definitiva</strong>.</p>
+        </header>
+        <div class="maqueta" aria-hidden="true">
+          <div class="maqueta__cab"><span>Desempeño</span><span class="mono">Exp. 0142</span></div>
+          <div class="m-barras">
+            <div style="--v:.64"><span class="mono">64</span><i></i><small>Mes 1</small></div>
+            <div style="--v:.78"><span class="mono">78</span><i></i><small>Mes 2</small></div>
+            <div style="--v:.89"><span class="mono">89</span><i></i><small>Mes 3</small></div>
+            <div class="m-barras__opinion"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><b>Favorable</b><small>Opinión final</small></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== CÓMO FUNCIONA -->
+<section class="seccion proceso oscuro" id="como-funciona" aria-labelledby="t-proceso">
+  <span class="grano" aria-hidden="true"></span>
+  <div class="contenedor">
+    <div class="encabezado encabezado--doble revela">
+      <div>
+        <p class="eyebrow eyebrow--claro">Cómo funciona</p>
+        <h2 id="t-proceso">De la vacante a la decisión, <em>en seis etapas.</em></h2>
+      </div>
+      <div class="encabezado__lead">
+        <p>Cada cuadro es un día del periodo. Recorra las etapas y vea qué pasa en cada uno.</p>
+        <div class="selector" role="radiogroup" aria-label="Modalidad">
+          <button type="button" role="radio" aria-checked="true" data-modalidad="90">Onboarding 90</button>
+          <button type="button" role="radio" aria-checked="false" data-modalidad="180">Onboarding 180</button>
+          <span class="selector__marca" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proceso__grid">
+      <div class="proceso__visual">
+        <div class="calendario" data-calendario>
+          <div class="calendario__cab">
+            <div class="calendario__dia"><span class="mono">Día</span><b data-dia class="cero">0</b><span class="mono" data-dia-total>de 90</span></div>
+            <div class="calendario__fase" data-fase>Antes de iniciar</div>
+          </div>
+          <div class="calendario__meses" data-meses></div>
+          <div class="calendario__pie">
+            <ul class="calendario__leyenda">
+              <li><i class="l-nodos"></i>Nodos (teoría)</li>
+              <li><i class="l-entr"></i>Entrenamiento en sitio</li>
+              <li><i class="l-eval"></i>Prueba mensual</li>
+              <li><i class="l-dec"></i>Opinión y decisión</li>
+            </ul>
+            <div class="calendario__pasos" aria-label="Recorrer etapas">
+              <button type="button" data-paso-dir="-1" aria-label="Etapa anterior">←</button>
+              <span class="mono" data-paso-num>Etapa 1 / 6</span>
+              <button type="button" data-paso-dir="1" aria-label="Siguiente etapa">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ol class="etapas">
+        <li class="etapa" data-etapa="1">
+          <span class="etapa__n mono">01</span>
+          <div>
+            <p class="etapa__cuando mono">Antes de iniciar</p>
+            <h3>Diagnóstico</h3>
+            <p>Definimos con su equipo de RH la metodología por actividad, ramo y puesto: qué se aprende, dónde se practica y cómo se documenta.</p>
+            <p class="etapa__quien"><span>VERAL</span><span>Su RH</span></p>
+          </div>
+        </li>
+        <li class="etapa" data-etapa="2">
+          <span class="etapa__n mono">02</span>
+          <div>
+            <p class="etapa__cuando mono">Antes de iniciar</p>
+            <h3>Selección</h3>
+            <p>Reclutamos y seleccionamos en conjunto. Usted aprueba a cada candidato antes de que entre al programa.</p>
+            <p class="etapa__quien"><span>En conjunto</span></p>
+          </div>
+        </li>
+        <li class="etapa" data-etapa="3">
+          <span class="etapa__n mono">03</span>
+          <div>
+            <p class="etapa__cuando mono">Día 1</p>
+            <h3>Contratación</h3>
+            <p>VERAL firma el contrato de capacitación inicial y da de alta a la persona en el IMSS con su salario real desde el primer día.</p>
+            <p class="etapa__quien"><span>VERAL</span></p>
+          </div>
+        </li>
+        <li class="etapa" data-etapa="4">
+          <span class="etapa__n mono">04</span>
+          <div>
+            <p class="etapa__cuando mono" data-txt90="Días 1 a 60" data-txt180="Días 1 a 120">Días 1 a 60</p>
+            <h3>Nodos</h3>
+            <p>La teoría avanza por nodos en Easy Learning. Usted ve en todo momento el avance de cada persona y de cada unidad.</p>
+            <p class="etapa__quien"><span>VERAL</span></p>
+          </div>
+        </li>
+        <li class="etapa" data-etapa="5">
+          <span class="etapa__n mono">05</span>
+          <div>
+            <p class="etapa__cuando mono" data-txt90="Días 1 a 90, según jornada" data-txt180="Días 1 a 180, según jornada">Días 1 a 90, según jornada</p>
+            <h3>Entrenamiento</h3>
+            <p>Práctica en su centro de trabajo con bitácora diaria y el acompañamiento del jefe directo. Al cierre de cada mes, una prueba de desempeño.</p>
+            <p class="etapa__quien"><span>VERAL</span><span>Jefe directo</span></p>
+          </div>
+        </li>
+        <li class="etapa" data-etapa="6">
+          <span class="etapa__n mono">06</span>
+          <div>
+            <p class="etapa__cuando mono" data-txt90="Al cierre, a más tardar el día 90" data-txt180="Al cierre, a más tardar el día 180">Al cierre, a más tardar el día 90</p>
+            <h3>Opinión y decisión</h3>
+            <p>Emitimos una opinión final por persona, con su fundamento. Si es favorable y usted decide contratar, se integra a su plantilla por tiempo indeterminado. Si no, VERAL cierra la relación conforme a la ley.</p>
+            <p class="etapa__quien"><span class="cliente">Usted decide</span></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== MODALIDADES -->
+<section class="seccion modalidades" aria-labelledby="t-modalidades">
+  <div class="contenedor">
+    <div class="encabezado revela">
+      <p class="eyebrow">Dos modalidades</p>
+      <h2 id="t-modalidades">El periodo que marca la ley, <em>ni un día más.</em></h2>
+    </div>
+    <div class="modalidades__grid">
+      <article class="modalidad revela" style="--i:0">
+        <div class="modalidad__cab">
+          <p class="mono">Onboarding</p>
+          <p class="modalidad__cifra">90</p>
+          <p class="modalidad__dias">días como máximo</p>
+        </div>
+        <ul class="lista-check">
+          <li>Puestos operativos, administrativos, comerciales y técnicos</li>
+          <li>Fuerza de campo: promotoría, ventas de ruta, distribución</li>
+          <li>Prueba de desempeño al cierre de cada mes</li>
+          <li>Opinión final por persona</li>
+        </ul>
+        <p class="modalidad__ley mono">Art. 39-B LFT · improrrogable (39-D)</p>
+      </article>
+      <article class="modalidad modalidad--oscura revela" style="--i:1">
+        <div class="modalidad__cab">
+          <p class="mono">Onboarding</p>
+          <p class="modalidad__cifra">180</p>
+          <p class="modalidad__dias">días como máximo</p>
+        </div>
+        <ul class="lista-check">
+          <li>Dirección, gerencia y administración general</li>
+          <li>Puestos que requieren conocimientos especializados</li>
+          <li>Pruebas mensuales de liderazgo y resultados</li>
+          <li>Opinión final por persona</li>
+        </ul>
+        <p class="modalidad__ley mono">Art. 39-B LFT · improrrogable (39-D)</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== ENTREGABLES -->
+<section class="seccion entregables" aria-labelledby="t-entregables">
+  <div class="contenedor entregables__grid">
+    <div class="entregables__texto revela">
+      <p class="eyebrow">Qué recibe</p>
+      <h2 id="t-entregables">Un expediente por persona. <em>Un reporte por unidad.</em></h2>
+      <p class="lead">Todo lo que pasa durante el periodo queda documentado. Cuando llega la hora de decidir, la evidencia ya está reunida.</p>
+      <ol class="entregables__lista" data-entregables-lista>
+        <li><button type="button" data-ver-exp="exp"><span class="mono">01</span>Metodología por puesto</button></li>
+        <li><button type="button" data-ver-exp="exp"><span class="mono">02</span>Expediente por persona</button></li>
+        <li><button type="button" data-ver-exp="nodos"><span class="mono">03</span>Avance de nodos</button></li>
+        <li><button type="button" data-ver-exp="bitacora"><span class="mono">04</span>Bitácora de entrenamiento</button></li>
+        <li><button type="button" data-ver-exp="pruebas"><span class="mono">05</span>Pruebas periódicas</button></li>
+        <li><button type="button" data-ver-exp="pruebas"><span class="mono">06</span>Opinión final y reporte por unidad</button></li>
+      </ol>
+    </div>
+
+    <div class="expediente revela" style="--i:1" data-expediente-demo>
+      <div class="expediente__pestanas" role="tablist" aria-label="Vista previa del expediente">
+        <button type="button" role="tab" id="etab-exp" aria-controls="epanel-exp" aria-selected="true" data-exp-tab="exp">Expediente</button>
+        <button type="button" role="tab" id="etab-nodos" aria-controls="epanel-nodos" aria-selected="false" tabindex="-1" data-exp-tab="nodos">Nodos</button>
+        <button type="button" role="tab" id="etab-bitacora" aria-controls="epanel-bitacora" aria-selected="false" tabindex="-1" data-exp-tab="bitacora">Bitácora</button>
+        <button type="button" role="tab" id="etab-pruebas" aria-controls="epanel-pruebas" aria-selected="false" tabindex="-1" data-exp-tab="pruebas">Pruebas</button>
+      </div>
+      <div class="expediente__hoja">
+        <div class="expediente__vista" role="tabpanel" id="epanel-exp" aria-labelledby="etab-exp">
+          <div class="expediente__cab">
+            <div>
+              <p class="mono">Expediente 0142</p>
+              <p class="expediente__puesto">Promotor de ruta</p>
+              <p class="expediente__unidad">Unidad Norte · Centro de costos 214</p>
+            </div>
+            <span class="sello"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Favorable</span>
+          </div>
+          <dl class="expediente__datos">
+            <div><dt>Modalidad</dt><dd>Onboarding 90</dd></div>
+            <div><dt>Alta IMSS</dt><dd>Día 1 · salario real</dd></div>
+            <div><dt>Nodos</dt><dd>10 de 10</dd></div>
+            <div><dt>Bitácora</dt><dd>62 jornadas</dd></div>
+          </dl>
+          <ul class="expediente__docs">
+            <li><i></i>Contrato de capacitación inicial<span class="mono">PDF</span></li>
+            <li><i></i>Programa de capacitación del puesto<span class="mono">PDF</span></li>
+            <li><i></i>Pruebas mensuales (3)<span class="mono">PDF</span></li>
+            <li><i></i>Opinión final firmada<span class="mono">PDF</span></li>
+          </ul>
+        </div>
+
+        <div class="expediente__vista" role="tabpanel" id="epanel-nodos" aria-labelledby="etab-nodos" hidden>
+          <div class="expediente__cab">
+            <div>
+              <p class="mono">Easy Learning · Avance teórico</p>
+              <p class="expediente__puesto">Ruta de aprendizaje</p>
+              <p class="expediente__unidad">10 nodos liberados secuencialmente</p>
+            </div>
+            <span class="sello"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>100 %</span>
+          </div>
+          <ul class="m-nodos m-nodos--exp">
+            <li class="ok"><i></i>Inducción y políticas operativas<span class="mono">100 %</span></li>
+            <li class="ok"><i></i>Catálogo y estándares de servicio<span class="mono">100 %</span></li>
+            <li class="ok"><i></i>Seguridad vial y protocolo en ruta<span class="mono">100 %</span></li>
+            <li class="ok"><i></i>Atención a clientes y objeciones<span class="mono">100 %</span></li>
+            <li class="ok"><i></i>Cierre, cobranza y reporte diario<span class="mono">100 %</span></li>
+          </ul>
+        </div>
+
+        <div class="expediente__vista" role="tabpanel" id="epanel-bitacora" aria-labelledby="etab-bitacora" hidden>
+          <div class="expediente__cab">
+            <div>
+              <p class="mono">Entrenamiento en sitio · 62 jornadas</p>
+              <p class="expediente__puesto">Bitácora semanal</p>
+              <p class="expediente__unidad">Supervisor asignado: R. Mendoza</p>
+            </div>
+            <span class="m-chip m-chip--cian">Jornada completa</span>
+          </div>
+          <ul class="m-bitacora m-bitacora--exp">
+            <li><span class="mono">SEM 1</span><b>Recorrido acompañado · 12 clientes</b><span class="m-chip">38 h</span></li>
+            <li><span class="mono">SEM 3</span><b>Levantamiento de pedidos con apoyo</b><span class="m-chip">40 h</span></li>
+            <li><span class="mono">SEM 6</span><b>Ruta autónoma · reporte de cobranza</b><span class="m-chip">40 h</span></li>
+            <li class="hoy"><span class="mono">SEM 10</span><b>Cierre de metas y auditoría en punto</b><span class="m-chip m-chip--cian">Validado</span></li>
+          </ul>
+        </div>
+
+        <div class="expediente__vista" role="tabpanel" id="epanel-pruebas" aria-labelledby="etab-pruebas" hidden>
+          <div class="expediente__cab">
+            <div>
+              <p class="mono">Evaluaciones periódicas · Exp. 0142</p>
+              <p class="expediente__puesto">Evolución y opinión final</p>
+              <p class="expediente__unidad">Comisión Mixta de Capacitación</p>
+            </div>
+            <span class="sello"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>89 / 100</span>
+          </div>
+          <div class="exp-barras">
+            <div class="exp-barra"><span class="mono">Mes 1</span><div class="exp-barra__pista"><i style="width:64%"></i></div><b class="mono">64</b></div>
+            <div class="exp-barra"><span class="mono">Mes 2</span><div class="exp-barra__pista"><i style="width:78%"></i></div><b class="mono">78</b></div>
+            <div class="exp-barra"><span class="mono">Mes 3</span><div class="exp-barra__pista"><i style="width:89%"></i></div><b class="mono">89</b></div>
+          </div>
+          <p class="exp-nota"><strong>Opinión favorable:</strong> cumple dominio teórico y ejecución en ruta. Apto para contratación por tiempo indeterminado si usted así lo decide.</p>
+        </div>
+      </div>
+      <div class="expediente__hoja expediente__hoja--atras"></div>
+      <div class="expediente__hoja expediente__hoja--atras2"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== PARA QUIÉN -->
+<section class="seccion para-quien" id="para-quien" aria-labelledby="t-paraquien">
+  <div class="contenedor">
+    <div class="encabezado encabezado--doble revela">
+      <div>
+        <p class="eyebrow">Para quién</p>
+        <h2 id="t-paraquien">Para empresas que contratan <em>en serio</em> y en volumen.</h2>
+      </div>
+      <p class="encabezado__lead">Un mismo método de integración en todas sus plazas, con reportes por unidad de negocio o centro de costos.</p>
+    </div>
+
+    <div class="segmentos">
+      <article class="segmento segmento--grande revela" style="--i:0">
+        <svg class="segmento__ico" aria-hidden="true"><use href="#i-ruta"/></svg>
+        <h3>Fuerza de campo</h3>
+        <p>Promotoría, ventas de ruta, técnicos y distribución. Contratan en volumen y pierden a muchos en los primeros meses. Aquí cada ola entra con fecha de cierre.</p>
+        <span class="segmento__etq mono">Field force</span>
+      </article>
+      <article class="segmento revela" style="--i:1">
+        <svg class="segmento__ico" aria-hidden="true"><use href="#i-unidades"/></svg>
+        <h3>Varias unidades o centros de costos</h3>
+        <p>Cadenas comerciales, logística, manufactura y centros de contacto que necesitan integrar igual en todas partes.</p>
+      </article>
+      <article class="segmento revela" style="--i:2">
+        <svg class="segmento__ico" aria-hidden="true"><use href="#i-olas"/></svg>
+        <h3>Olas de contratación</h3>
+        <p>Aperturas de sucursal, nuevas plantas o proyectos que exigen incorporar a muchas personas con orden.</p>
+      </article>
+      <article class="segmento revela" style="--i:3">
+        <svg class="segmento__ico" aria-hidden="true"><use href="#i-direccion"/></svg>
+        <h3>Dirección y especialistas</h3>
+        <p>Con Onboarding 180, el liderazgo y los resultados se miden durante meses, no en una entrevista.</p>
+      </article>
+      <article class="segmento revela" style="--i:4">
+        <svg class="segmento__ico" aria-hidden="true"><use href="#i-rh"/></svg>
+        <h3>Equipos de RH compactos</h3>
+        <p>Profesionalice su onboarding sin crear un área nueva: contratos, nómina del periodo y pruebas corren por nuestra cuenta.</p>
+      </article>
+    </div>
+
+    <aside class="no-es revela" aria-labelledby="t-noes">
+      <div class="no-es__titulo">
+        <span class="doble-barra-ico" aria-hidden="true"></span>
+        <h3 id="t-noes">Lo que no hacemos</h3>
+      </div>
+      <ul>
+        <li>No ofrecemos personal temporal ni cubrimos picos de temporada.</li>
+        <li>No reducimos cuotas de seguridad social: la persona cotiza con su salario real desde el día uno.</li>
+        <li>No prorrogamos periodos ni reingresamos a la misma persona al programa.</li>
+      </ul>
+      <p>Cada lugar del programa corresponde a una vacante que usted va a cubrir en definitiva.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ===================================================================== BENEFICIOS POR ÁREA -->
+<section class="seccion beneficios" aria-labelledby="t-beneficios">
+  <div class="contenedor">
+    <div class="encabezado revela">
+      <p class="eyebrow">Por qué conviene</p>
+      <h2 id="t-beneficios">Cada área de su empresa <em>gana algo distinto.</em></h2>
+    </div>
+
+    <div class="pestanas revela" data-pestanas>
+      <div class="pestanas__lista" role="tablist" aria-label="Áreas de la empresa">
+        <button role="tab" id="tab-rh" aria-controls="panel-rh" aria-selected="true">Recursos Humanos</button>
+        <button role="tab" id="tab-op" aria-controls="panel-op" aria-selected="false" tabindex="-1">Operaciones</button>
+        <button role="tab" id="tab-fin" aria-controls="panel-fin" aria-selected="false" tabindex="-1">Finanzas</button>
+        <button role="tab" id="tab-dg" aria-controls="panel-dg" aria-selected="false" tabindex="-1">Dirección general</button>
+      </div>
+
+      <div class="pestanas__panel" role="tabpanel" id="panel-rh" aria-labelledby="tab-rh">
+        <p class="pestanas__frase">«Un onboarding documentado de punta a punta, <em>sin crear un área nueva.</em>»</p>
+        <ul class="pestanas__puntos">
+          <li><b>Metodología lista</b>Programa por puesto, nodos y criterios de evaluación acordados con usted.</li>
+          <li><b>Menos carga operativa</b>Contratos, nómina del periodo, plataforma, bitácoras y pruebas corren por cuenta de VERAL.</li>
+          <li><b>Decisiones respaldadas</b>Cada contratación definitiva se apoya en capacitación, práctica y pruebas documentadas.</li>
+        </ul>
+      </div>
+      <div class="pestanas__panel" role="tabpanel" id="panel-op" aria-labelledby="tab-op" hidden>
+        <p class="pestanas__frase">«Su fuerza de campo llega <em>entrenada</em> a la contratación definitiva.»</p>
+        <ul class="pestanas__puntos">
+          <li><b>Práctica real</b>El entrenamiento ocurre en su centro de trabajo, dentro de la jornada, con bitácora diaria.</li>
+          <li><b>Planeación por olas</b>Integre grupos completos con fechas de inicio y de cierre claras.</li>
+          <li><b>Un mismo estándar</b>La misma metodología en cada plaza, ruta o unidad de negocio.</li>
+        </ul>
+      </div>
+      <div class="pestanas__panel" role="tabpanel" id="panel-fin" aria-labelledby="tab-fin" hidden>
+        <p class="pestanas__frase">«Honorario por persona y costo laboral <em>a costo,</em> con CFDI.»</p>
+        <ul class="pestanas__puntos">
+          <li><b>Costo previsible</b>Una cuota de implementación y un honorario mensual por persona, según modalidad.</li>
+          <li><b>Sin margen oculto</b>El costo laboral del periodo se factura a costo, comprobable con los CFDI de nómina.</li>
+          <li><b>Reporte por centro de costos</b>Cada unidad ve lo que invierte y a quién integra.</li>
+        </ul>
+      </div>
+      <div class="pestanas__panel" role="tabpanel" id="panel-dg" aria-labelledby="tab-dg" hidden>
+        <p class="pestanas__frase">«Crecer por olas, con una decisión <em>documentada</em> en cada contratación.»</p>
+        <ul class="pestanas__puntos">
+          <li><b>Rotación administrada</b>La salida de quien no se adapta ocurre dentro de un periodo acotado y con cierre ordenado.</li>
+          <li><b>Crecimiento ordenado</b>Abra plazas y unidades con un proceso de integración que ya funciona.</li>
+          <li><b>Cumplimiento visible</b>Una figura prevista en la LFT, con capacitación real y expediente completo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== LEGAL -->
+<section class="seccion legal oscuro" aria-labelledby="t-legal">
+  <span class="grano" aria-hidden="true"></span>
+  <span class="arco arco--legal" aria-hidden="true"></span>
+  <div class="contenedor legal__grid">
+    <div class="revela">
+      <p class="eyebrow eyebrow--claro">Fundamento</p>
+      <h2 id="t-legal">Una figura prevista <em>en la ley.</em></h2>
+      <p class="lead">La Ley Federal del Trabajo permite que una relación de trabajo inicie con un periodo de capacitación inicial. El modelo BCSTC lo convierte en un proceso con método y evidencia.</p>
+      <ul class="reglas">
+        <li>IMSS con salario real desde el día uno</li>
+        <li>Un solo periodo por persona, sin prórroga</li>
+        <li>Cada lugar corresponde a una vacante real</li>
+        <li>Capacitación demostrable: nodos, bitácora y pruebas</li>
+        <li>Comisión Mixta de Capacitación propia</li>
+      </ul>
+    </div>
+    <dl class="articulos revela" style="--i:1">
+      <div><dt class="mono">Art. 35</dt><dd>Las relaciones de trabajo pueden ser por tiempo determinado o indeterminado y, en su caso, sujetas a prueba o a capacitación inicial.</dd></div>
+      <div><dt class="mono">Art. 39-B</dt><dd>La capacitación inicial dura hasta tres meses, o hasta seis en puestos de dirección, gerenciales o de conocimientos especializados.</dd></div>
+      <div><dt class="mono">Art. 39-D</dt><dd>Los periodos de prueba y de capacitación inicial son improrrogables.</dd></div>
+      <div><dt class="mono">Art. 39-E</dt><dd>Si la relación subsiste al concluir el periodo, se considera por tiempo indeterminado.</dd></div>
+      <div><dt class="mono">Art. 153-A</dt><dd>La capacitación puede impartirse dentro o fuera de la empresa, con instituciones especializadas.</dd></div>
+      <p class="articulos__nota">Figura prevista en la Ley Federal del Trabajo. Cada implementación se revisa jurídicamente según la operación del cliente.</p>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================================================================== PREGUNTAS -->
+<section class="seccion preguntas" id="preguntas" aria-labelledby="t-faq">
+  <div class="contenedor preguntas__grid">
+    <div class="revela preguntas__intro">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2 id="t-faq">Lo que suelen <em>preguntarnos.</em></h2>
+      <p>¿Tiene otra? Escríbanos; le respondemos con gusto.</p>
+      <a class="enlace-flecha" href="#" data-wa="preguntas">Preguntar por WhatsApp <svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+    </div>
+    <div class="acordeon revela" style="--i:1">
+      <details>
+        <summary>¿Quién es el patrón durante la capacitación inicial?</summary>
+        <div><p>VERAL. Firmamos el contrato de capacitación inicial por escrito, damos de alta a la persona en el IMSS con su salario real desde el primer día, pagamos la nómina y las prestaciones de ley y, si la relación no continúa, el finiquito.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué pasa al terminar el periodo?</summary>
+        <div><p>Usted recibe la opinión final de cada persona. Si es favorable y decide contratarla, coordinamos su alta en su plantilla por tiempo indeterminado. Si no, VERAL cierra la relación conforme a la ley. El periodo no se prorroga.</p></div>
+      </details>
+      <details>
+        <summary>¿Esto reduce mis cuotas del IMSS?</summary>
+        <div><p>No. La persona cotiza desde el primer día con su salario real. Lo que usted gana es método, evidencia para decidir y un costo previsible por persona.</p></div>
+      </details>
+      <details>
+        <summary>¿En qué se distingue de la subcontratación de personal?</summary>
+        <div><p>El programa existe para capacitar hacia una contratación definitiva: cada lugar corresponde a una vacante que usted va a cubrir, el periodo tiene el máximo que marca la ley y la capacitación es real y documentada. Cada implementación se revisa jurídicamente según su operación.</p></div>
+      </details>
+      <details>
+        <summary>¿Cómo se cobra?</summary>
+        <div><p>Una cuota de implementación por única vez, un honorario mensual por persona según la modalidad y el costo laboral del periodo a costo, sin margen y comprobable con los CFDI de nómina. Le enviamos una propuesta a la medida después del diagnóstico.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué son los nodos de Easy Learning?</summary>
+        <div><p>Son los módulos de la capacitación teórica en nuestra capacitadora Easy Learning. Cada nodo se libera cuando la persona domina el anterior, y usted ve el avance de cada quien.</p></div>
+      </details>
+      <details>
+        <summary>¿Quién recluta a los candidatos?</summary>
+        <div><p>Lo hacemos en conjunto con su equipo de RH, y usted aprueba a cada persona. Si lo prefiere, VERAL puede llevar el reclutamiento completo como servicio adicional.</p></div>
+      </details>
+      <details>
+        <summary>¿Funciona si tengo varias plazas o centros de costos?</summary>
+        <div><p>Sí. Es justo donde más ayuda: la misma metodología en cada unidad y un reporte por unidad de negocio o centro de costos.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== CONTACTO -->
+<section class="seccion contacto oscuro" id="contacto" aria-labelledby="t-contacto">
+  <span class="grano" aria-hidden="true"></span>
+  <span class="arco arco--contacto" aria-hidden="true"></span>
+  <span class="doble-barra doble-barra--contacto" aria-hidden="true"></span>
+  <div class="contenedor contacto__grid">
+    <div class="revela">
+      <p class="eyebrow eyebrow--claro">Siguiente paso</p>
+      <h2 id="t-contacto">Empiece por <em>un diagnóstico.</em></h2>
+      <p class="lead">En una conversación revisamos sus puestos, su volumen de contratación y cómo se ve hoy su rotación temprana. Después le enviamos una propuesta a la medida.</p>
+      <ul class="contacto__vias" data-contacto-vias>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg><a href="#" data-wa="contacto-via"><span data-veral="whatsappVisible" data-falta="WhatsApp"></span></a></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-correo"/></svg><a href="#" data-veral-href="correo"><span data-veral="correo" data-falta="correo"></span></a></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-telefono"/></svg><a href="#" data-veral-href="telefono"><span data-veral="telefono" data-falta="teléfono"></span></a></li>
+      </ul>
+      <p class="contacto__horario mono" data-contacto-horario hidden>Atención lunes a viernes · 9:00 a 18:00 h · Respuesta en 24 h hábiles</p>
+    </div>
+
+    <form class="formulario revela" style="--i:1" data-formulario novalidate>
+      <div class="formulario__fila">
+        <label><span>Nombre</span><input name="nombre" autocomplete="name" required></label>
+        <label><span>Empresa</span><input name="empresa" autocomplete="organization" required></label>
+      </div>
+      <div class="formulario__fila">
+        <label><span>Cargo</span><input name="cargo" autocomplete="organization-title"></label>
+        <label><span>Contrataciones al año</span>
+          <select name="volumen">
+            <option value="">Elija una opción</option>
+            <option>Menos de 50</option>
+            <option>De 50 a 200</option>
+            <option>De 200 a 500</option>
+            <option>Más de 500</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="formulario__chips">
+        <legend>¿Qué puestos quiere integrar?</legend>
+        <label><input type="checkbox" name="puestos" value="Fuerza de campo"><span>Fuerza de campo</span></label>
+        <label><input type="checkbox" name="puestos" value="Operativos"><span>Operativos</span></label>
+        <label><input type="checkbox" name="puestos" value="Administrativos"><span>Administrativos</span></label>
+        <label><input type="checkbox" name="puestos" value="Dirección o especialistas"><span>Dirección o especialistas</span></label>
+      </fieldset>
+      <label><span>Mensaje <small>(opcional)</small></span><textarea name="mensaje" rows="3"></textarea></label>
+      <label class="formulario__aviso"><input type="checkbox" name="aviso" required><span>Acepto el <a href="aviso-de-privacidad.html">aviso de privacidad</a>.</span></label>
+      <p class="formulario__error" role="alert" data-error hidden></p>
+      <button class="boton boton--cian boton--ancho" type="submit">
+        <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        Enviar por WhatsApp
+      </button>
+      <p class="formulario__nota">Se abre WhatsApp con su mensaje listo. Usted decide cuándo enviarlo.</p>
+      <div class="formulario__vista" data-vista hidden>
+        <div class="formulario__vista-cab">
+          <span class="mono" data-vista-titulo>Mensaje listo para enviar</span>
+          <button type="button" class="formulario__copiar" data-copiar-msg>Copiar texto</button>
+        </div>
+        <pre data-vista-texto></pre>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================================================================== PIE -->
+<footer class="pie">
+  <div class="contenedor pie__grid">
+    <div class="pie__marca">
+      <img src="assets/img/veral-principal-blanco.svg" alt="VERAL, Administradora y Operadora de Negocios" width="220" height="112">
+      <p>Capacite primero.<br><em>Contrate con evidencia.</em></p>
+    </div>
+    <nav class="pie__col" aria-label="Secciones">
+      <p class="mono">Modelo</p>
+      <a href="#modelo">Tres soportes</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="#como-funciona">Seis etapas</a>
+      <a href="#para-quien">Para quién</a>
+    </nav>
+    <div class="pie__col" data-pie-contacto>
+      <p class="mono">Contacto</p>
+      <a href="#" data-veral-href="correo"><span data-veral="correo" data-falta="correo"></span></a>
+      <a href="#" data-veral-href="telefono"><span data-veral="telefono" data-falta="teléfono"></span></a>
+      <span data-veral="ciudad" data-falta="ciudad"></span>
+    </div>
+    <div class="pie__col">
+      <p class="mono">Legal</p>
+      <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+      <span class="pie__razon" data-veral="razonSocial" data-falta="razón social"></span>
+    </div>
+  </div>
+  <div class="contenedor pie__base">
+    <p>© <span data-anio>2027</span> VERAL · Administradora y Operadora de Negocios</p>
+    <p class="mono">Figura prevista en la Ley Federal del Trabajo. Cada implementación se revisa jurídicamente según la operación del cliente.</p>
+  </div>
+</footer>
+
+<a class="wa-flotante" href="#" data-wa="flotante" aria-label="Escribir a VERAL por WhatsApp">
+  <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  <span>¿Hablamos?</span>
+</a>
+
+<!-- ===================================================================== ÍCONOS -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-correo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></g></symbol>
+  <symbol id="i-telefono" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6.6 3.5h2.6l1.5 4.2-2 1.4a11.5 11.5 0 0 0 6.2 6.2l1.4-2 4.2 1.5v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+  <symbol id="i-ruta" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="24" cy="24" r="3"/><path d="M11 8h9a4 4 0 0 1 0 8h-8a4 4 0 0 0 0 8h9"/></g></symbol>
+  <symbol id="i-unidades" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="4" y="4" width="10" height="10" rx="1"/><rect x="18" y="4" width="10" height="10" rx="1"/><rect x="4" y="18" width="10" height="10" rx="1"/><path d="M18 18h10v10H18z" stroke-dasharray="2.5 2.5"/></g></symbol>
+  <symbol id="i-olas" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 22h24M4 16h18M4 10h12"/><path d="m24 13 4 3-4 3" stroke-linejoin="round"/></g></symbol>
+  <symbol id="i-direccion" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><circle cx="16" cy="10" r="4.5"/><path d="M7 27c.8-5 4.4-8 9-8s8.2 3 9 8"/><path d="m16 19 1.6 3.4L16 27l-1.6-4.6z"/></g></symbol>
+  <symbol id="i-rh" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="4" width="20" height="24" rx="1.5"/><path d="M11 11h10M11 16h10M11 21h6"/></g></symbol>
+</svg>
+
+</body>
+</html>

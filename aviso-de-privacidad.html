@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aviso de privacidad · VERAL</title>
+  <meta name="description" content="Aviso de privacidad integral de VERAL, Administradora y Operadora de Negocios.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#223947">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+  <style>
+    .aviso-cab { background: var(--marino-900); color: #fff; padding: calc(var(--nav-alto) + 64px) 0 64px; position: relative; overflow: clip; isolation: isolate; }
+    .aviso-cab h1 { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); line-height: 1.05; letter-spacing: -.04em; color: #fff; }
+    .aviso-cab h1 em { color: var(--cian-300); }
+    .aviso-cab p.mono { margin-top: 20px; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+    .aviso-cab .arco { width: 360px; height: 360px; border-width: 50px; right: -180px; top: -120px; transform: rotate(90deg); border-color: var(--profundo); border-right-color: transparent; border-bottom-color: transparent; }
+    .aviso { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); padding: clamp(56px, 8vw, 104px) 0; }
+    .aviso nav { position: sticky; top: calc(var(--nav-alto) + 32px); align-self: start; display: grid; gap: 10px; font-size: .92rem; }
+    .aviso nav a { color: var(--tinta-2); text-decoration: none; }
+    .aviso nav a:hover { color: var(--cian-700); }
+    .aviso article { max-width: 46rem; }
+    .aviso h2 { font-size: 1.45rem; letter-spacing: -.025em; margin: 48px 0 14px; scroll-margin-top: calc(var(--nav-alto) + 24px); }
+    .aviso h2:first-child { margin-top: 0; }
+    .aviso h2 .mono { font-size: .8rem; color: var(--cian-700); margin-right: 12px; letter-spacing: .08em; }
+    .aviso p, .aviso li { color: var(--tinta-2); }
+    .aviso p + p { margin-top: 12px; }
+    .aviso ul { padding-left: 20px; margin: 12px 0; display: grid; gap: 6px; }
+    .aviso li::marker { color: var(--cian); }
+    .aviso strong { color: var(--marino); font-weight: 650; }
+    .aviso [data-veral]:empty::before { content: "[" attr(data-falta) "]"; color: var(--alerta); font-family: var(--f-mono); font-size: .9em; }
+    .aviso .recuadro { margin-top: 16px; padding: 20px 22px; background: var(--niebla); border-left: 3px solid var(--cian); border-radius: 2px; }
+    .volver { display: inline-flex; align-items: center; gap: 8px; margin-top: 56px; font: 600 .98rem/1 var(--f-display); color: var(--cian-700); text-decoration: none; }
+    .volver .ico { transform: rotate(180deg); }
+    @media (max-width: 860px) { .aviso { grid-template-columns: 1fr; } .aviso nav { position: static; grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="nav solido" data-nav>
+  <div class="nav__barra contenedor">
+    <a class="nav__logo" href="index.html" aria-label="VERAL, inicio">
+      <img class="nav__logo-blanco" src="assets/img/veral-lineal-blanco.svg" alt="VERAL" width="160" height="40">
+    </a>
+    <div class="nav__acciones" style="margin-left:auto">
+      <a class="boton boton--cian boton--chico" href="index.html#contacto">Agendar diagnóstico</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="aviso-cab">
+    <span class="arco" aria-hidden="true"></span>
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--claro">Legal</p>
+      <h1>Aviso de privacidad <em>integral</em></h1>
+      <p class="mono">Última actualización: diciembre de 2026</p>
+    </div>
+  </section>
+
+  <div class="contenedor aviso">
+    <nav aria-label="Apartados del aviso">
+      <a href="#responsable">1. Responsable</a>
+      <a href="#datos">2. Datos que tratamos</a>
+      <a href="#finalidades">3. Finalidades</a>
+      <a href="#transferencias">4. Transferencias</a>
+      <a href="#derechos">5. Derechos ARCO</a>
+      <a href="#revocacion">6. Revocación y límites</a>
+      <a href="#tecnologias">7. Tecnologías de rastreo</a>
+      <a href="#cambios">8. Cambios al aviso</a>
+      <a href="#autoridad">9. Autoridad</a>
+    </nav>
+
+    <article>
+      <h2 id="responsable"><span class="mono">01</span>Responsable del tratamiento</h2>
+      <p><strong><span data-veral="razonSocial" data-falta="razón social"></span></strong> («VERAL»), con domicilio en <span data-veral="direccion" data-falta="domicilio"></span>, es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025, y demás normativa aplicable.</p>
+      <p>Para cualquier asunto relacionado con sus datos personales puede escribirnos a <a href="#" data-veral-href="correo"><span data-veral="correo" data-falta="correo"></span></a>.</p>
+
+      <h2 id="datos"><span class="mono">02</span>Datos personales que tratamos</h2>
+      <p>A través de este sitio, de WhatsApp y del correo electrónico, tratamos los datos que usted nos proporciona directamente:</p>
+      <ul>
+        <li>Datos de identificación y contacto: nombre, cargo, empresa, teléfono, número de WhatsApp y correo electrónico.</li>
+        <li>Datos de la empresa que representa: volumen aproximado de contrataciones, tipo de puestos e información que comparta voluntariamente en su mensaje.</li>
+      </ul>
+      <p>No solicitamos en este sitio datos personales sensibles ni datos financieros o patrimoniales.</p>
+      <div class="recuadro">
+        <p>Las personas candidatas y las que participen en el Modelo de Flexibilidad Laboral BCSTC reciben un aviso de privacidad específico al iniciar su proceso, porque en ese caso tratamos datos adicionales necesarios para la relación de trabajo, la capacitación y las obligaciones ante las autoridades.</p>
+      </div>
+
+      <h2 id="finalidades"><span class="mono">03</span>Finalidades</h2>
+      <p><strong>Finalidades necesarias</strong> para la relación que usted solicita:</p>
+      <ul>
+        <li>Atender su solicitud de información y agendar un diagnóstico.</li>
+        <li>Elaborar y enviarle una propuesta de servicios.</li>
+        <li>Dar seguimiento a la relación comercial y, en su caso, formalizar la prestación del servicio.</li>
+      </ul>
+      <p><strong>Finalidades adicionales</strong>, que no son necesarias para el servicio:</p>
+      <ul>
+        <li>Enviarle información sobre nuevos servicios, contenidos o eventos de VERAL.</li>
+        <li>Elaborar estadísticas internas sobre el interés en nuestros servicios.</li>
+      </ul>
+      <p>Si no desea que tratemos sus datos para las finalidades adicionales, escríbanos a <a href="#" data-veral-href="correo"><span data-veral="correo" data-falta="correo"></span></a>. Su negativa no afectará la atención que le damos.</p>
+
+      <h2 id="transferencias"><span class="mono">04</span>Transferencias de datos</h2>
+      <p>VERAL no vende ni cede sus datos personales. Solo los compartimos cuando la ley lo permite sin su consentimiento, por ejemplo, para cumplir requerimientos de autoridades competentes.</p>
+      <p>Cuando usted nos escribe por WhatsApp, el servicio de mensajería trata sus datos conforme a sus propios términos y aviso de privacidad, que usted aceptó al usar esa aplicación.</p>
+
+      <h2 id="derechos"><span class="mono">05</span>Derechos de acceso, rectificación, cancelación y oposición</h2>
+      <p>Usted puede conocer qué datos tenemos y para qué los usamos (acceso), pedir que los corrijamos (rectificación), solicitar que los eliminemos (cancelación) u oponerse a su uso para fines específicos (oposición).</p>
+      <p>Para ejercerlos, envíe una solicitud a <a href="#" data-veral-href="correo"><span data-veral="correo" data-falta="correo"></span></a> con:</p>
+      <ul>
+        <li>Su nombre y un medio para comunicarle la respuesta.</li>
+        <li>Un documento que acredite su identidad o, en su caso, la de su representante.</li>
+        <li>La descripción clara del derecho que desea ejercer y de los datos involucrados.</li>
+      </ul>
+      <p>Le responderemos en los plazos que establece la ley y, si procede, haremos efectiva su solicitud dentro de los plazos legales siguientes a nuestra respuesta.</p>
+
+      <h2 id="revocacion"><span class="mono">06</span>Revocación del consentimiento y límites al uso</h2>
+      <p>Puede revocar en cualquier momento el consentimiento que nos haya otorgado, o limitar el uso y la divulgación de sus datos, con una solicitud al mismo correo. En algunos casos no podremos atenderla de inmediato si la ley nos obliga a seguir tratando ciertos datos.</p>
+
+      <h2 id="tecnologias"><span class="mono">07</span>Cookies y tecnologías de rastreo</h2>
+      <p>Este sitio no utiliza cookies de rastreo, herramientas de analítica ni publicidad dirigida.</p>
+
+      <h2 id="cambios"><span class="mono">08</span>Cambios a este aviso</h2>
+      <p>Este aviso puede actualizarse por cambios en la ley, en nuestros servicios o en nuestras prácticas. Publicaremos cualquier cambio en esta misma página, con la fecha de la última actualización.</p>
+
+      <h2 id="autoridad"><span class="mono">09</span>Autoridad competente</h2>
+      <p>Si considera que su derecho a la protección de datos personales ha sido vulnerado, puede acudir a la Secretaría Anticorrupción y Buen Gobierno, autoridad en la materia conforme a la ley vigente.</p>
+
+      <a class="volver" href="index.html"><svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg>Volver al inicio</a>
+    </article>
+  </div>
+</main>
+
+<footer class="pie" style="padding-bottom:48px">
+  <div class="contenedor pie__base" style="padding-top:0">
+    <p>© <span data-anio>2027</span> VERAL · Administradora y Operadora de Negocios</p>
+    <p class="mono"><a href="index.html" style="color:inherit">Inicio</a></p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+<script src="assets/js/datos.js"></script>
+<script>
+  (function () {
+    var D = window.VERAL || {};
+    document.querySelectorAll("[data-veral]").forEach(function (el) { var v = D[el.getAttribute("data-veral")]; if (v) el.textContent = v; });
+    document.querySelectorAll('[data-veral-href="correo"]').forEach(function (el) { if (D.correo) el.href = "mailto:" + D.correo; else el.removeAttribute("href"); });
+    var a = document.querySelector("[data-anio]"); if (a) a.textContent = Math.max(2027, new Date().getFullYear());
+  })();
+</script>
+</body>
+</html>

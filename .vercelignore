@@ -1,0 +1,6 @@
+Entregables/
+_editables/
+*.md
+.DS_Store
+*.db
+*.rvf
